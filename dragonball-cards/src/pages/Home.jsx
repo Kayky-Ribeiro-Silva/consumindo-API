@@ -14,7 +14,7 @@ export default function Home(){
 
         try{
             const response = await axios.get(
-                `https://dragonball-api.com.br/api/characters?page=${p}&limit=12`
+                `https://dragonball-api.com/api/characters?page=${p}&limit=12`
             );
 
             if(!response.data.items || response.data.items.length === 0){
